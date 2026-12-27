@@ -28,7 +28,7 @@ Aplikasi pengelola tugas kuliah berbasis web (**TaskFlow**) yang dibangun untuk 
 ## Struktur Direktori
 
 ```text
-pemweb-lab14-todo-[NIM]/
+pemweb-lab14-todo-42530034/
 ├── config/
 │   └── database.js        # Koneksi MySQL Pool berbasis Promise
 ├── public/
